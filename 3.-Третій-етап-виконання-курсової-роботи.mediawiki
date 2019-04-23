@@ -9,7 +9,7 @@
 Операція з персональним вибором користувача повинна записуватись у окремий тип даних і передаватись як додаток до html - css.
 
 ===Обраний ADT===
-Для вирішення завдання я використав абстрактний тип даних "ADT Dictionary", і структуру даних "hashing: separate chaining". Маючи за основу структуру даних "array", я зробив "Hash Table implementation in Python", тобто написав, так званий, клас "dict" через "array", який назвав HashTable. Таким чином мені буде зручно отримувати дані від користувача, а головне швидко їх знаходити і вживляти у css.
+Для вирішення завдання я використав абстрактний тип даних "ADT Dictionary", і структуру даних "hashing: separate chaining". Маючи за основу структуру даних "array", я зробив "Hash Table implementation in Python", тобто написав, так званий, клас "dict" через "array", який назвав '''HashTable'''. Таким чином мені буде зручно отримувати дані від користувача, а головне швидко їх знаходити і вживляти у css.
 
 ===Приклад використання ADT===
 <source lang="python">
@@ -21,3 +21,4 @@ print(em.search("color")) # Result: "#255"
 </source>
 
 === Діаграма класу===
+[[https://github.com/Voravomas/converterProject/blob/master/Images/ADT%20UML-Diagram.png]]
